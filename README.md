@@ -4,7 +4,9 @@
 
 一句话：**让孩子开口说英语，而不是只背单词表。**
 
-![首页](https://raw.githubusercontent.com/xiaolurenya/kaikouxue/main/screenshots/01-home.png)
+![首页](screenshots/01-home.png)
+
+![VIP](screenshots/02-vip.png)
 
 ## 功能特性
 
@@ -88,7 +90,11 @@ docker pull xiaoluya/kaikouxue:latest
 
 ## 安装到飞牛 fnOS
 
-在应用中心搜索「开口学」，或从 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 下载 `.fpk` 手动安装。
+**直接下载：** [kaikouxue_1.0.0_x86.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/kaikouxue_1.0.0_x86.fpk)（27 KB，飞牛应用商店之外手动安装）
+
+或到 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 页面下载。
+
+安装后应用中心会出现「开口学」，端口 18090 / 18443，数据保存在 `/var/apps/kaikouxue/shares/kaikouxue/data`。
 
 ## 许可
 
