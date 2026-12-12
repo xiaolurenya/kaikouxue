@@ -90,11 +90,11 @@ docker pull xiaoluya/kaikouxue:latest
 
 ## 安装到飞牛 fnOS
 
-**直接下载：** [kaikouxue_1.0.0_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/kaikouxue_1.0.0_all.fpk)（27 KB，x86 + ARM 合包）
+**直接下载：** [com.xiaolurenya.kaikouxue_1.0.0_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/com.xiaolurenya.kaikouxue_1.0.0_all.fpk)（27 KB，x86 + ARM 合包）
 
 或到 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 页面下载。
 
-安装后应用中心会出现「开口学」，端口 18090 / 18443，数据保存在 `/var/apps/kaikouxue/shares/kaikouxue/data`。
+安装后应用中心会出现「开口学」，端口 18090 / 18443，数据保存在 `/var/apps/com.xiaolurenya.kaikouxue/shares/kaikouxue/data`。
 
 ## 许可
 
