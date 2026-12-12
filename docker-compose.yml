@@ -1,0 +1,20 @@
+services:
+  kaikouxue:
+    image: xiaoluya/kaikouxue:latest
+    container_name: kaikouxue
+    restart: unless-stopped
+    ports:
+      - "18090:8080"    # 网页入口
+      - "18443:18443"   # HTTPS 入口（麦克风必须）
+    environment:
+      TZ: Asia/Shanghai
+      PORT: 8080
+      HTTPS_PORT: 18443
+      DATA_DIR: /data
+    volumes:
+      - ./kaikouxue-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/api/bootstrap"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

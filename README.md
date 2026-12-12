@@ -1,0 +1,101 @@
+# 开口学 · KaiKou
+
+> 小学到高中的**英语背单词**应用：多版本教材同步、逐词发音评测、真人语音朗读完整名著、人机对话、四六级考研词书。
+
+一句话：**让孩子开口说英语，而不是只背单词表。**
+
+![首页](https://raw.githubusercontent.com/xiaolurenya/kaikouxue/main/screenshots/01-home.png)
+
+## 功能特性
+
+| 模块 | 说明 |
+|---|---|
+| 多版本教材 | 人教版（小学/初中/高中）、外研社、北师大、沪教牛津，按单元同步 |
+| 四种练法 | 学习（三档自评）/ 测验（四选一连击）/ 跟读（麦克风评分）/ 默写（听音拼写）|
+| 智能复习 | SM-2 间隔重复算法，到期词优先、随机打乱、遗忘曲线 |
+| 错题本 | 自动收录答错词，可一键重学或标记为已会 |
+| 朗读名著 | Project Gutenberg 完整原文：安徒生童话、小王子、爱丽丝、福尔摩斯、双城记等 9 本 / 1665 篇 |
+| 人机对话 | 20 个生活场景，AI 提问 + 麦克风回答 + 发音评分 |
+| 趣味闯关 | 30 关三星评分，词汇按词频由易到难 |
+| 家长控制 | 4 位密码保护设置、每日时长限制、自定义奖励 |
+| 数据统计 | 学习时长、正确率、记忆曲线、成就徽章（20 枚）|
+
+## 快速开始（Docker）
+
+```bash
+docker run -d \
+  --name kaikouxue \
+  --restart unless-stopped \
+  -p 18090:8080 \
+  -p 18443:18443 \
+  -v $(pwd)/kaikouxue-data:/data \
+  xiaoluya/kaikouxue:latest
+```
+
+打开 http://NAS-IP:18090 即可使用。
+
+> **麦克风功能需要 HTTPS**：浏览器规定非 HTTPS 页面禁止访问麦克风。
+> 用 `https://NAS-IP:18443` 访问（自签名证书，浏览器提示时选择「继续前往」）。
+> 语音识别在 **Microsoft Edge** 上最稳。
+
+### docker compose
+
+```yaml
+services:
+  kaikouxue:
+    image: xiaoluya/kaikouxue:latest
+    container_name: kaikouxue
+    restart: unless-stopped
+    ports:
+      - "18090:8080"
+      - "18443:18443"
+    environment:
+      TZ: Asia/Shanghai
+      PORT: 8080
+      DATA_DIR: /data
+    volumes:
+      - ./kaikouxue-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/api/bootstrap"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+```
+
+## 数据与隐私
+
+- 全部数据保存在本地 `/data`（SQLite），**不上传任何服务器**
+- 无账号、无追踪、无广告
+- 发音使用微软 Edge TTS（在线合成），词库/名著数据随镜像内置
+
+## 关于 VIP
+
+基础功能（人教版教材、4000 核心词、常见短语、四大练法、闯关）**完全免费永久可用**。
+VIP 用于解锁：外研社/北师大/沪教牛津教材、四六级/考研/雅思/托福/GRE 词书、人机对话、名著朗读。
+
+激活码不公开，**免费获取**：加 QQ **435675554**，备注「开口学」。
+
+## 镜像标签
+
+| 标签 | 说明 |
+|---|---|
+| `latest` | 最新稳定版 |
+| `1.0.0` | 首发版本 |
+
+```bash
+docker pull xiaoluya/kaikouxue:latest
+```
+
+## 安装到飞牛 fnOS
+
+在应用中心搜索「开口学」，或从 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 下载 `.fpk` 手动安装。
+
+## 许可
+
+本项目仅提供镜像与使用说明，核心源码不公开。
+词表来自 [qwerty-learner](https://github.com/RealKai42/qwerty-learner)，词典来自 [ECDICT](https://github.com/skywind3000/ECDICT)，名著全文来自 [Project Gutenberg](https://www.gutenberg.org/)。
+
+## 联系
+
+- QQ：435675554（激活码 / 问题反馈 / 功能建议）
+
