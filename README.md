@@ -31,7 +31,7 @@ docker run -d \
   -p 18090:8080 \
   -p 18443:18443 \
   -v $(pwd)/kaikouxue-data:/data \
-  xiaoluya/kaikouxue@sha256:95a18100621e799ed0596fe2bb57905f370a25e36d12b15597b7e3fc12102460
+  xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
 ```
 
 打开 http://NAS-IP:18090 即可使用。
@@ -45,7 +45,7 @@ docker run -d \
 ```yaml
 services:
   kaikouxue:
-    image: xiaoluya/kaikouxue@sha256:95a18100621e799ed0596fe2bb57905f370a25e36d12b15597b7e3fc12102460
+    image: xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
     container_name: kaikouxue
     restart: unless-stopped
     ports:
@@ -85,18 +85,18 @@ VIP 用于解锁：外研社/北师大/沪教牛津教材、四六级/考研/雅
 |---|---|
 | 仓库 | `xiaoluya/kaikouxue` |
 | tag | `1.0.0`（固定不变） |
-| 当前 digest | `sha256:95a18100621e799ed0596fe2bb57905f370a25e36d12b15597b7e3fc12102460` |
+| 当前 digest | `sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd` |
 | 架构 | `linux/amd64` + `linux/arm64` |
 
 推荐按 digest 拉取（不可变，永远拿到这一版）：
 
 ```bash
-docker pull xiaoluya/kaikouxue@sha256:95a18100621e799ed0596fe2bb57905f370a25e36d12b15597b7e3fc12102460
+docker pull xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
 ```
 
 ## 安装到飞牛 fnOS
 
-**直接下载：** [com.xiaolurenya.kaikouxue_1.0.0_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/com.xiaolurenya.kaikouxue_1.0.0_all.fpk)（27 KB，x86 + ARM 合包）
+**直接下载：** [com.xiaolurenya.kaikouxue_1.0.1_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/com.xiaolurenya.kaikouxue_1.0.1_all.fpk)（27 KB，x86 + ARM 合包，已签名）
 
 或到 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 页面下载。
 
