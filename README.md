@@ -90,7 +90,7 @@ docker pull xiaoluya/kaikouxue:latest
 
 ## 安装到飞牛 fnOS
 
-**直接下载：** [kaikouxue_1.0.0_x86.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/kaikouxue_1.0.0_x86.fpk)（27 KB，飞牛应用商店之外手动安装）
+**直接下载：** [kaikouxue_1.0.0_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/kaikouxue_1.0.0_all.fpk)（27 KB，x86 + ARM 合包）
 
 或到 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 页面下载。
 
