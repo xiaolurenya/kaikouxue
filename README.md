@@ -6,7 +6,7 @@
 
 ![首页](screenshots/01-home.png)
 
-![VIP](screenshots/02-vip.png)
+![设置](screenshots/02-settings.png)
 
 ## 功能特性
 
@@ -31,7 +31,7 @@ docker run -d \
   -p 18090:8080 \
   -p 18443:18443 \
   -v $(pwd)/kaikouxue-data:/data \
-  xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
+  xiaoluya/kaikouxue@sha256:36bc7f0c028136f22d96c0813b4871a0597f57c25381c0d81f38c3a0a1ee0252
 ```
 
 打开 http://NAS-IP:18090 即可使用。
@@ -45,7 +45,7 @@ docker run -d \
 ```yaml
 services:
   kaikouxue:
-    image: xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
+    image: xiaoluya/kaikouxue@sha256:36bc7f0c028136f22d96c0813b4871a0597f57c25381c0d81f38c3a0a1ee0252
     container_name: kaikouxue
     restart: unless-stopped
     ports:
@@ -70,12 +70,13 @@ services:
 - 无账号、无追踪、无广告
 - 发音使用微软 Edge TTS（在线合成），词库/名著数据随镜像内置
 
-## 关于 VIP
+## 完全免费
 
-基础功能（人教版教材、4000 核心词、常见短语、四大练法、闯关）**完全免费永久可用**。
-VIP 用于解锁：外研社/北师大/沪教牛津教材、四六级/考研/雅思/托福/GRE 词书、人机对话、名著朗读。
+**全部功能免费，无需激活码、无需注册。**
 
-激活码不公开，**免费获取**：加 QQ **435675554**，备注「开口学」。
+包括：人教版 / 外研社 / 北师大 / 沪教牛津全部教材、四六级 / 考研 / 雅思 / 托福 / GRE 词书、4000 核心词、常见短语、20 个场景人机对话、9 本名著全文朗读、30 关闯关、成就徽章。
+
+使用中遇到问题或想要新功能，联系作者 QQ **435675554**。
 
 ## 镜像与版本策略
 
@@ -85,18 +86,18 @@ VIP 用于解锁：外研社/北师大/沪教牛津教材、四六级/考研/雅
 |---|---|
 | 仓库 | `xiaoluya/kaikouxue` |
 | tag | `1.0.0`（固定不变） |
-| 当前 digest | `sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd` |
+| 当前 digest | `sha256:36bc7f0c028136f22d96c0813b4871a0597f57c25381c0d81f38c3a0a1ee0252` |
 | 架构 | `linux/amd64` + `linux/arm64` |
 
 推荐按 digest 拉取（不可变，永远拿到这一版）：
 
 ```bash
-docker pull xiaoluya/kaikouxue@sha256:5debe3db2cd573a02ffbe3cbd9c8c43c94475d368472977f6f18e079fb85d3fd
+docker pull xiaoluya/kaikouxue@sha256:36bc7f0c028136f22d96c0813b4871a0597f57c25381c0d81f38c3a0a1ee0252
 ```
 
 ## 安装到飞牛 fnOS
 
-**直接下载：** [com.xiaolurenya.kaikouxue_1.0.1_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/com.xiaolurenya.kaikouxue_1.0.1_all.fpk)（27 KB，x86 + ARM 合包，已签名）
+**直接下载：** [com.xiaolurenya.kaikouxue_1.0.2_all.fpk](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.0.0/com.xiaolurenya.kaikouxue_1.0.2_all.fpk)（27 KB，x86 + ARM 合包，已签名）
 
 或到 [Releases](https://github.com/xiaolurenya/kaikouxue/releases) 页面下载。
 
