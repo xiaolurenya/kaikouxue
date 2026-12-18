@@ -31,7 +31,7 @@ docker run -d \
   -p 18090:8080 \
   -p 18443:18443 \
   -v $(pwd)/kaikouxue-data:/data \
-  xiaoluya/kaikouxue@sha256:c9f3851870ad22e2df38788f38b98556430b0a0556fb56c66f9adeb040d95bfc
+  xiaoluya/kaikouxue@sha256:14bcfad6f0fcc060cb1f326864454eba7a7b2551379ff065b9e08db2e97572b7
 ```
 
 打开 http://NAS-IP:18090 即可使用。
@@ -45,7 +45,7 @@ docker run -d \
 ```yaml
 services:
   kaikouxue:
-    image: xiaoluya/kaikouxue@sha256:c9f3851870ad22e2df38788f38b98556430b0a0556fb56c66f9adeb040d95bfc
+    image: xiaoluya/kaikouxue@sha256:14bcfad6f0fcc060cb1f326864454eba7a7b2551379ff065b9e08db2e97572b7
     container_name: kaikouxue
     restart: unless-stopped
     ports:
@@ -86,13 +86,13 @@ services:
 |---|---|
 | 仓库 | `xiaoluya/kaikouxue` |
 | tag | `1.0.0`（固定不变） |
-| 当前 digest | `sha256:c9f3851870ad22e2df38788f38b98556430b0a0556fb56c66f9adeb040d95bfc` |
+| 当前 digest | `sha256:14bcfad6f0fcc060cb1f326864454eba7a7b2551379ff065b9e08db2e97572b7` |
 | 架构 | `linux/amd64` + `linux/arm64` |
 
 推荐按 digest 拉取（不可变，永远拿到这一版）：
 
 ```bash
-docker pull xiaoluya/kaikouxue@sha256:c9f3851870ad22e2df38788f38b98556430b0a0556fb56c66f9adeb040d95bfc
+docker pull xiaoluya/kaikouxue@sha256:14bcfad6f0fcc060cb1f326864454eba7a7b2551379ff065b9e08db2e97572b7
 ```
 
 ## 安装到飞牛 fnOS
@@ -112,3 +112,11 @@ docker pull xiaoluya/kaikouxue@sha256:c9f3851870ad22e2df38788f38b98556430b0a0556
 
 - QQ：435675554（激活码 / 问题反馈 / 功能建议）
 
+
+## 飞牛 fnOS 安装
+
+在应用中心手动安装 [v1.1.0 FPK](https://github.com/xiaolurenya/kaikouxue/releases/download/v1.1.0/com.xiaolurenya.kaikouxue_1.1.0_all.fpk)，默认端口 18090。首次打开需设置家长密码。
+
+## 手机 APP
+
+[下载 Android 版](https://github.com/xiaolurenya/moyu-app)
